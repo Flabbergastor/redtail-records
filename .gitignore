@@ -1,0 +1,38 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Next.js build & types
+/.next/
+/out/
+/build/
+next-env.d.ts
+*.tsbuildinfo
+
+# Testing & reports
+/coverage
+/playwright-report
+/test-results
+/blob-report
+
+# Environment secrets (keep .env.example committed)
+.env
+.env.*
+!.env.example
+
+# OS / Editor / Keys
+.DS_Store
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+id_rsa*
+id_ed25519*
+npm-debug.log*
+
+# Never commit agent metadata inside project root
+.agents/
+.vercel
+.env*
